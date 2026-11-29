@@ -134,7 +134,7 @@ if (require("readr")) {
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: fiery-hart                                  
-#>               ID: 1OAvHo2987AzPijrny-y63EP8BjLRc_XwYBfvcWCUXRM
+#>               ID: 1NHzU_FGlNADJgziOfwIf1Gywt5jMtR1QFPvLLql9s0E
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -147,7 +147,7 @@ if (require("readr")) {
 range_speedread(ss)
 #> ✔ Reading from fiery-hart.
 #> ℹ Export URL:
-#>   <https://docs.google.com/spreadsheets/d/1OAvHo2987AzPijrny-y63EP8BjLRc_XwYBfvcWCUXRM/export?format=csv>
+#>   <https://docs.google.com/spreadsheets/d/1NHzU_FGlNADJgziOfwIf1Gywt5jMtR1QFPvLLql9s0E/export?format=csv>
 #> Rows: 71 Columns: 2
 #> ── Column specification ───────────────────────────────────────────────
 #> Delimiter: ","
@@ -174,5 +174,5 @@ range_speedread(ss)
 # clean up
 googledrive::drive_trash(ss)
 #> File trashed:
-#> • fiery-hart <id: 1OAvHo2987AzPijrny-y63EP8BjLRc_XwYBfvcWCUXRM>
+#> • fiery-hart <id: 1NHzU_FGlNADJgziOfwIf1Gywt5jMtR1QFPvLLql9s0E>
 ```

@@ -78,7 +78,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: range-autofit-demo                          
-#>               ID: 1kNTUeBqsmiah0hLTUl49hptZn-SsZquuuFzIrRMdsKM
+#>               ID: 13zUYk2ljHRs0-gqh6_mAX7O4G8NCfc8lw_FNUuInnZs
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -115,5 +115,5 @@ gs4_find("range-autofit-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
 #> • range-autofit-demo
-#>   <id: 1kNTUeBqsmiah0hLTUl49hptZn-SsZquuuFzIrRMdsKM>
+#>   <id: 13zUYk2ljHRs0-gqh6_mAX7O4G8NCfc8lw_FNUuInnZs>
 ```

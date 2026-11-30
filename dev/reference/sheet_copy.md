@@ -145,7 +145,7 @@ gs4_find("sheet-copy-demo") %>%
   googledrive::drive_trash()
 #> Files trashed:
 #> • sheet-copy-demo-bbb
-#>   <id: 1sbyga5vrXVa1EQy1m4ARfNZIofq7mhi4wb2g6LuAT3M>
+#>   <id: 1p5YazHfp-Sxz5DulVVaog4S47crOisOBF885kX_z4os>
 #> • sheet-copy-demo-aaa
-#>   <id: 1kjaB9gqUeEYzFusSq3BAe2r4H-rP_HEYGiayh_W2vfU>
+#>   <id: 1X86snEY7UvGPrVtvmg1mAhwXGDGhAPC53FFeNYvzBX8>
 ```

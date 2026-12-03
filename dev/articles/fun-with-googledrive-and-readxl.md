@@ -36,7 +36,7 @@ Put the iris data into a csv file.
 ``` r
 
 (iris_tempfile <- tempfile(pattern = "iris-", fileext = ".csv"))
-#> [1] "/tmp/RtmpIt6w6N/iris-24da7e78f43d.csv"
+#> [1] "/tmp/RtmpgqIN0H/iris-277a2b2d3af.csv"
 write.csv(iris, iris_tempfile, row.names = FALSE)
 ```
 
@@ -48,15 +48,15 @@ to upload the csv and simultaneously convert to a Sheet.
 
 (iris_ss <- drive_upload(iris_tempfile, type = "spreadsheet"))
 #> Local file:
-#> • /tmp/RtmpIt6w6N/iris-24da7e78f43d.csv
+#> • /tmp/RtmpgqIN0H/iris-277a2b2d3af.csv
 #> Uploaded into Drive file:
-#> • iris-24da7e78f43d <id: 1CAMSQ6_UPNRucAzw-e76X5PKtdmyShkby8LdJcR8qEI>
+#> • iris-277a2b2d3af <id: 1nmRgDIA2_qeAc0xSykNBlZDxdzE2PtQZqXhHQpTNMd0>
 #> With MIME type:
 #> • application/vnd.google-apps.spreadsheet
 #> # A dribble: 1 × 3
-#>   name              id       drive_resource   
-#>   <chr>             <drv_id> <list>           
-#> 1 iris-24da7e78f43d 1CAMSQ6… <named list [38]>
+#>   name             id       drive_resource   
+#>   <chr>            <drv_id> <list>           
+#> 1 iris-277a2b2d3af 1nmRgDI… <named list [38]>
 
 # visit the new Sheet in the browser, in an interactive session!
 drive_browse(iris_ss)
@@ -67,7 +67,7 @@ Read data from the private Sheet into R.
 ``` r
 
 read_sheet(iris_ss, range = "B1:D6")
-#> ✔ Reading from iris-24da7e78f43d.csv.
+#> ✔ Reading from iris-277a2b2d3af.csv.
 #> ✔ Range B1:D6.
 #> # A tibble: 5 × 3
 #>   Sepal.Width Petal.Length Petal.Width
@@ -86,12 +86,12 @@ Download the Sheet as an Excel workbook.
 ``` r
 
 (iris_xlsxfile <- sub("[.]csv", ".xlsx", iris_tempfile))
-#> [1] "/tmp/RtmpIt6w6N/iris-24da7e78f43d.xlsx"
+#> [1] "/tmp/RtmpgqIN0H/iris-277a2b2d3af.xlsx"
 drive_download(iris_ss, path = iris_xlsxfile, overwrite = TRUE)
 #> File downloaded:
-#> • iris-24da7e78f43d <id: 1CAMSQ6_UPNRucAzw-e76X5PKtdmyShkby8LdJcR8qEI>
+#> • iris-277a2b2d3af <id: 1nmRgDIA2_qeAc0xSykNBlZDxdzE2PtQZqXhHQpTNMd0>
 #> Saved locally as:
-#> • /tmp/RtmpIt6w6N/iris-24da7e78f43d.xlsx
+#> • /tmp/RtmpgqIN0H/iris-277a2b2d3af.xlsx
 ```
 
 ## Read xlsx with readxl
@@ -128,5 +128,5 @@ file.remove(iris_tempfile, iris_xlsxfile)
 #> [1] TRUE TRUE
 drive_trash(iris_ss)
 #> File trashed:
-#> • iris-24da7e78f43d <id: 1CAMSQ6_UPNRucAzw-e76X5PKtdmyShkby8LdJcR8qEI>
+#> • iris-277a2b2d3af <id: 1nmRgDIA2_qeAc0xSykNBlZDxdzE2PtQZqXhHQpTNMd0>
 ```

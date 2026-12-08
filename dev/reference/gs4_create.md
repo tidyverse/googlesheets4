@@ -74,9 +74,6 @@ gs4_create(
   sheets = c("alpha", "beta")
 )
 #> ✔ Creating new Sheet: gs4-create-demo-4.
-#> ✖ Request 1 failed [503: UNAVAILABLE].
-#> ℹ Will retry in 1.8s.
-#> ✔ Request 2 successful!
 
 my_data <- data.frame(x = 1)
 gs4_create(
@@ -95,10 +92,10 @@ gs4_create(
 gs4_find("gs4-create-demo") %>%
   googledrive::drive_trash()
 #> Files trashed:
-#> • gs4-create-demo-6 <id: 1AHFKCPXGjBPPpIE3MoCpcaByjeOaIQxVa_z3yuuBHNs>
-#> • gs4-create-demo-5 <id: 1gvzlFjHhV0x3RJ80j_YeEgqakmIklXAV7YCtDIxJix8>
-#> • gs4-create-demo-4 <id: 1aMjU6L5aYoaGbtzVnR32y1yJFFk4xkqwke2dAXIvynU>
-#> • gs4-create-demo-3 <id: 1vDdbS46WO9cp3tT015km5nHsqGcZiERdzQeoEFVhcOU>
-#> • gs4-create-demo-2 <id: 1VosorUqEjESzT9vzfqxBMgSD4fQj-DjFWDJl0NX-hio>
-#> • gs4-create-demo-1 <id: 1W5uFjuF3rXHOnKMJayi9MoeGJcRmhkvI9novk3DwQNI>
+#> • gs4-create-demo-6 <id: 1ReIm3qaHJaHwgOTztl30vVvZiB7rgoCpdM6lJHNxYlI>
+#> • gs4-create-demo-5 <id: 1xa5ds0s7ywo-frZyX6fui30EqldAX3U63dLRiEZD9kI>
+#> • gs4-create-demo-4 <id: 1zhJDgtH67oN_0BWK6FyLZ8Ro0sn28sd6B1hJc3OB4qU>
+#> • gs4-create-demo-3 <id: 1m9hxFKELwr6Y9uydD6q23q5MqtVHoeCnXm6FTyJxo34>
+#> • gs4-create-demo-2 <id: 1iwmEb1xt-t3ciIlf8sp8n0EtuQ5tI3pK_KHTnHDPDCk>
+#> • gs4-create-demo-1 <id: 1G2iYA_nkJeANRP039VfF2YSK5V6s_HeZeQ_v6XLWsGE>
 ```

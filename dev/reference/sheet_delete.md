@@ -76,10 +76,10 @@ sheet_properties(ss)
 #>   name   index         id type  visible grid_rows grid_columns data  
 #>   <chr>  <int>      <int> <chr> <lgl>       <int>        <int> <list>
 #> 1 Sheet1     0          0 GRID  TRUE         1000           26 <NULL>
-#> 2 alpha      1 1102523321 GRID  TRUE         1000           26 <NULL>
-#> 3 beta       2  281704136 GRID  TRUE         1000           26 <NULL>
-#> 4 gamma      3  493159791 GRID  TRUE         1000           26 <NULL>
-#> 5 delta      4 2033315801 GRID  TRUE         1000           26 <NULL>
+#> 2 alpha      1 1056608983 GRID  TRUE         1000           26 <NULL>
+#> 3 beta       2 1225892858 GRID  TRUE         1000           26 <NULL>
+#> 4 gamma      3 1052431866 GRID  TRUE         1000           26 <NULL>
+#> 5 delta      4 1707466454 GRID  TRUE         1000           26 <NULL>
 
 # delete sheets
 sheet_delete(ss, 1)
@@ -98,12 +98,12 @@ sheet_properties(ss)
 #> # A tibble: 1 × 8
 #>   name  index         id type  visible grid_rows grid_columns data  
 #>   <chr> <int>      <int> <chr> <lgl>       <int>        <int> <list>
-#> 1 delta     0 2033315801 GRID  TRUE         1000           26 <NULL>
+#> 1 delta     0 1707466454 GRID  TRUE         1000           26 <NULL>
 
 # clean up
 gs4_find("delete-sheets-from-me") %>%
   googledrive::drive_trash()
 #> File trashed:
 #> • delete-sheets-from-me
-#>   <id: 16SRHZSlOq2w5-0GitIiCnDk3sWKlnHLH9IpXQB07xco>
+#>   <id: 1VvZ-i4vcIqtQfZkKL3yGMW_Y6o0r1BF4N1_IS0oySbc>
 ```

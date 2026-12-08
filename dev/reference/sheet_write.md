@@ -117,9 +117,9 @@ df <- data.frame(
 
 # specify only a data frame, get a new Sheet, with a random name
 ss <- write_sheet(df)
-#> ✔ Creating new Sheet: despotic-carp.
+#> ✔ Creating new Sheet: heartsick-sealion.
 read_sheet(ss)
-#> ✔ Reading from despotic-carp.
+#> ✔ Reading from heartsick-sealion.
 #> ✔ Range df.
 #> # A tibble: 3 × 2
 #>       x y    
@@ -131,7 +131,7 @@ read_sheet(ss)
 # clean up
 googledrive::drive_trash(ss)
 #> File trashed:
-#> • despotic-carp <id: 1dHvzg-GmXhEL5gc-LpkBts6R_avz1jyVnkKKNoYQh74>
+#> • heartsick-sealion <id: 1ZsdcepdVJZm4PrS7l7n0pImPLoEQtwQFEdhx-Ku2aZs>
 
 # create a Sheet with some initial, placeholder data
 ss <- gs4_create(
@@ -155,9 +155,9 @@ sheet_properties(ss)
 #> # A tibble: 3 × 8
 #>   name  index         id type  visible grid_rows grid_columns data  
 #>   <chr> <int>      <int> <chr> <lgl>       <int>        <int> <list>
-#> 1 alpha     0 2022423289 GRID  TRUE            2            1 <NULL>
-#> 2 omega     1 1506446811 GRID  TRUE           33           11 <NULL>
-#> 3 df        2  417410623 GRID  TRUE            4            2 <NULL>
+#> 1 alpha     0  693340385 GRID  TRUE            2            1 <NULL>
+#> 2 omega     1 1196883048 GRID  TRUE           33           11 <NULL>
+#> 3 df        2 1853208445 GRID  TRUE            4            2 <NULL>
 
 # view your magnificent creation in the browser
 gs4_browse(ss)
@@ -166,5 +166,5 @@ gs4_browse(ss)
 gs4_find("sheet-write-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • sheet-write-demo <id: 1xjcVQS7DNRrJ2c16qecI_0V0qjSLyUkIaBi8AHt7zMY>
+#> • sheet-write-demo <id: 14tNkrLdLdLcYaJy7xnx6H9-yI10lJQEhYuDGjWA6P-U>
 ```

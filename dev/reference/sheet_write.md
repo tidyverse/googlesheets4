@@ -119,6 +119,35 @@ df <- data.frame(
 ss <- write_sheet(df)
 #> ✔ Creating new Sheet: heartsick-sealion.
 read_sheet(ss)
+#> ✖ Request 1 failed [429: RESOURCE_EXHAUSTED, per user quota].
+#> ℹ Will retry in 61.9s.
+#> ⠙ Retry happens in  1m
+#> ⠹ Retry happens in  1m
+#> ⠸ Retry happens in  1m
+#> ⠼ Retry happens in  1m
+#> ⠴ Retry happens in  1m
+#> ⠦ Retry happens in 47s
+#> ⠧ Retry happens in 44s
+#> ⠇ Retry happens in 41s
+#> ⠏ Retry happens in 38s
+#> ⠋ Retry happens in 35s
+#> ⠙ Retry happens in 32s
+#> ⠹ Retry happens in 29s
+#> ⠸ Retry happens in 26s
+#> ⠼ Retry happens in 23s
+#> ⠴ Retry happens in 20s
+#> ⠦ Retry happens in 17s
+#> ⠧ Retry happens in 14s
+#> ⠇ Retry happens in 11s
+#> ⠏ Retry happens in  8s
+#> ⠋ Retry happens in  5s
+#> ⠙ Retry happens in  2s
+#> ⠙ Retry happens in  0s
+#> ✖ Request 2 failed [429: RESOURCE_EXHAUSTED, per user quota].
+#> ℹ Will retry in 2.3s.
+#> ⠙ Retry happens in  1s
+#> ⠙ Retry happens in  0s
+#> ✔ Request 3 successful!
 #> ✔ Reading from heartsick-sealion.
 #> ✔ Range df.
 #> # A tibble: 3 × 2
@@ -131,7 +160,7 @@ read_sheet(ss)
 # clean up
 googledrive::drive_trash(ss)
 #> File trashed:
-#> • heartsick-sealion <id: 1ZsdcepdVJZm4PrS7l7n0pImPLoEQtwQFEdhx-Ku2aZs>
+#> • heartsick-sealion <id: 1riKxqoa65zshjPW3L1VT0wI1tmOgbuLyXTvqFFR3V7c>
 
 # create a Sheet with some initial, placeholder data
 ss <- gs4_create(
@@ -155,9 +184,9 @@ sheet_properties(ss)
 #> # A tibble: 3 × 8
 #>   name  index         id type  visible grid_rows grid_columns data  
 #>   <chr> <int>      <int> <chr> <lgl>       <int>        <int> <list>
-#> 1 alpha     0  693340385 GRID  TRUE            2            1 <NULL>
-#> 2 omega     1 1196883048 GRID  TRUE           33           11 <NULL>
-#> 3 df        2 1853208445 GRID  TRUE            4            2 <NULL>
+#> 1 alpha     0  990864379 GRID  TRUE            2            1 <NULL>
+#> 2 omega     1 1009699754 GRID  TRUE           33           11 <NULL>
+#> 3 df        2  467107850 GRID  TRUE            4            2 <NULL>
 
 # view your magnificent creation in the browser
 gs4_browse(ss)
@@ -166,5 +195,5 @@ gs4_browse(ss)
 gs4_find("sheet-write-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • sheet-write-demo <id: 14tNkrLdLdLcYaJy7xnx6H9-yI10lJQEhYuDGjWA6P-U>
+#> • sheet-write-demo <id: 10MN4LjkJGTN1-rTIKhdjrVXGa1SNnu5mnNJc89qepic>
 ```

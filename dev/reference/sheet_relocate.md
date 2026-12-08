@@ -122,5 +122,5 @@ gs4_find("sheet-relocate-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
 #> • sheet-relocate-demo
-#>   <id: 1YTa-ocQ78Q1NHbd-PMyJIflh4AlBKKMLsQ3H9dEKVyE>
+#>   <id: 1AoGSxtCQVDcSVEK8CofKL-wKjC4V_eTCW36e61C7Ntk>
 ```

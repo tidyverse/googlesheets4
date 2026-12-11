@@ -43,7 +43,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: gs4-formula-demo                            
-#>               ID: 1Jb1zV-ErRkfuxe0XszdLtylxCn2eHyMGNRZ5sStSBJk
+#>               ID: 1ui2GTvnkI1geZTuoyQKcArQni3q7A8-rRRpT3e-Ew6g
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -97,5 +97,5 @@ sheet_write(miscellany, ss = ss)
 gs4_find("gs4-formula-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • gs4-formula-demo <id: 1Jb1zV-ErRkfuxe0XszdLtylxCn2eHyMGNRZ5sStSBJk>
+#> • gs4-formula-demo <id: 1ui2GTvnkI1geZTuoyQKcArQni3q7A8-rRRpT3e-Ew6g>
 ```

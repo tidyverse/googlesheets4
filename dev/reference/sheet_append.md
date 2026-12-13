@@ -122,5 +122,5 @@ identical(deaths, deaths_replica)
 gs4_find("sheet-append-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • sheet-append-demo <id: 1OqxDyAU9zijKxTf1x2pdu9MmKjNaYb_MuLCxoK68naQ>
+#> • sheet-append-demo <id: 12GRHQMFHBvm3NEzqJ0Mw3iOFDI-H9f-KDbNUlCZ5_C0>
 ```

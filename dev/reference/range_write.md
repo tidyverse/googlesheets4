@@ -155,7 +155,7 @@ Other write functions:
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: range-write-demo                            
-#>               ID: 1ZMSuv5Zu5IEGTnW8l_ToNhwwRKXMNxhDJjg95TBs44k
+#>               ID: 1qQcbuiRJHaKeaisnlbGddjavh--BE9--X3R38khwuL8
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 2                                           
@@ -200,5 +200,5 @@ range_write(ss, data = dat, range = "beta!C5", col_names = FALSE)
 gs4_find("range-write-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • range-write-demo <id: 1ZMSuv5Zu5IEGTnW8l_ToNhwwRKXMNxhDJjg95TBs44k>
+#> • range-write-demo <id: 1qQcbuiRJHaKeaisnlbGddjavh--BE9--X3R38khwuL8>
 ```

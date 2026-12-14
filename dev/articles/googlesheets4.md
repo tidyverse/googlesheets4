@@ -216,7 +216,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: unfearing-guineafowl                        
-#>               ID: 1unrfQnDPmABg71l8qjCw541UthiEvNr-o91RYFYv0QE
+#>               ID: 1iri8-fFsRL8I5spuV8qLjdXSpIwa2_tx0yvY0wO-dTc
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -241,7 +241,7 @@ so we can specify the new Sheet’s name.
 googledrive::drive_trash(ss)
 #> File trashed:
 #> • unfearing-guineafowl
-#>   <id: 1unrfQnDPmABg71l8qjCw541UthiEvNr-o91RYFYv0QE>
+#>   <id: 1iri8-fFsRL8I5spuV8qLjdXSpIwa2_tx0yvY0wO-dTc>
 
 ss <- gs4_create("testy-hedgehog", sheets = df)
 #> ✔ Creating new Sheet: testy-hedgehog.
@@ -249,7 +249,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: testy-hedgehog                              
-#>               ID: 1eKW5NbGcQHBrDlabEDOZl53Azn9A0Be_fTvBuHv96K8
+#>               ID: 11Xlvez52sHccQnfCY8A-uwch2F7qJU-2xsBh3hA0pZo
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -272,7 +272,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: testy-hedgehog                              
-#>               ID: 1eKW5NbGcQHBrDlabEDOZl53Azn9A0Be_fTvBuHv96K8
+#>               ID: 11Xlvez52sHccQnfCY8A-uwch2F7qJU-2xsBh3hA0pZo
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 2                                           
@@ -354,12 +354,12 @@ sheet_properties(ss)
 #> # A tibble: 2 × 8
 #>   name     index         id type  visible grid_rows grid_columns data  
 #>   <chr>    <int>      <int> <chr> <lgl>       <int>        <int> <list>
-#> 1 df           0 1407506658 GRID  TRUE            9            2 <NULL>
-#> 2 chickwts     1 2037860805 GRID  TRUE           72            2 <NULL>
+#> 1 df           0 1836653694 GRID  TRUE            9            2 <NULL>
+#> 2 chickwts     1 1228266797 GRID  TRUE           72            2 <NULL>
 
 googledrive::drive_trash(ss)
 #> File trashed:
-#> • testy-hedgehog <id: 1eKW5NbGcQHBrDlabEDOZl53Azn9A0Be_fTvBuHv96K8>
+#> • testy-hedgehog <id: 11Xlvez52sHccQnfCY8A-uwch2F7qJU-2xsBh3hA0pZo>
 ```
 
 The article [Write

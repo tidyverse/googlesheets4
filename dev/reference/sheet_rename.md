@@ -82,5 +82,5 @@ ss %>%
 gs4_find("sheet-rename-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • sheet-rename-demo <id: 1WSldJs9giuCyS6VSMZLR4WdOgDF9KykQXVelfIMsFxs>
+#> • sheet-rename-demo <id: 1pAEg1XE69eLhk_A63f67Jf9iUX426Jwa8Gb9mHAp8cc>
 ```

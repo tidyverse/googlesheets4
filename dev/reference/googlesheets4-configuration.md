@@ -66,7 +66,7 @@ It is powered by the gargle package, which consults several options:
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: gs4-quiet-demo                              
-#>               ID: 146MAwh3dFUTgOxQiexc38Oca_Vs1ZMiR05V2MIOVIXI
+#>               ID: 1lhsAjOVquhG4IACi0iJ0K31kYByiGVqQDkldRWDSsSw
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -84,9 +84,6 @@ range_write(ss, data = data.frame(x = 1, y = "a"))
 with_gs4_quiet(
   ss %>% sheet_append(data.frame(x = 2, y = "b"))
 )
-#> ✖ Request 1 failed [500: DATA_LOSS].
-#> ℹ Will retry in 1.8s.
-#> ✔ Request 2 successful!
 
 # message: "Writing ..., Appending ..."
 ss %>% sheet_append(data.frame(x = 3, y = "c"))
@@ -115,5 +112,5 @@ read_sheet(ss)
 gs4_find("gs4-quiet-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • gs4-quiet-demo <id: 146MAwh3dFUTgOxQiexc38Oca_Vs1ZMiR05V2MIOVIXI>
+#> • gs4-quiet-demo <id: 1lhsAjOVquhG4IACi0iJ0K31kYByiGVqQDkldRWDSsSw>
 ```

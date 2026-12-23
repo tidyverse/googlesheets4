@@ -36,7 +36,7 @@ Put the iris data into a csv file.
 ``` r
 
 (iris_tempfile <- tempfile(pattern = "iris-", fileext = ".csv"))
-#> [1] "/tmp/RtmpsSr7p6/iris-23bd5a6dc56b.csv"
+#> [1] "/tmp/Rtmp0MsJcK/iris-27be458f0b9e.csv"
 write.csv(iris, iris_tempfile, row.names = FALSE)
 ```
 
@@ -48,15 +48,15 @@ to upload the csv and simultaneously convert to a Sheet.
 
 (iris_ss <- drive_upload(iris_tempfile, type = "spreadsheet"))
 #> Local file:
-#> • /tmp/RtmpsSr7p6/iris-23bd5a6dc56b.csv
+#> • /tmp/Rtmp0MsJcK/iris-27be458f0b9e.csv
 #> Uploaded into Drive file:
-#> • iris-23bd5a6dc56b <id: 1Gb2mtnsZXfhCOYSPT3PfNeHYUERwEU3vkcTcUJR9E6U>
+#> • iris-27be458f0b9e <id: 111bZx-YVAw_lxzvVYg9sYR2_RpIldG8aSPuN3aFyHsY>
 #> With MIME type:
 #> • application/vnd.google-apps.spreadsheet
 #> # A dribble: 1 × 3
 #>   name              id       drive_resource   
 #>   <chr>             <drv_id> <list>           
-#> 1 iris-23bd5a6dc56b 1Gb2mtn… <named list [38]>
+#> 1 iris-27be458f0b9e 111bZx-… <named list [38]>
 
 # visit the new Sheet in the browser, in an interactive session!
 drive_browse(iris_ss)
@@ -67,7 +67,7 @@ Read data from the private Sheet into R.
 ``` r
 
 read_sheet(iris_ss, range = "B1:D6")
-#> ✔ Reading from iris-23bd5a6dc56b.csv.
+#> ✔ Reading from iris-27be458f0b9e.csv.
 #> ✔ Range B1:D6.
 #> # A tibble: 5 × 3
 #>   Sepal.Width Petal.Length Petal.Width
@@ -86,12 +86,12 @@ Download the Sheet as an Excel workbook.
 ``` r
 
 (iris_xlsxfile <- sub("[.]csv", ".xlsx", iris_tempfile))
-#> [1] "/tmp/RtmpsSr7p6/iris-23bd5a6dc56b.xlsx"
+#> [1] "/tmp/Rtmp0MsJcK/iris-27be458f0b9e.xlsx"
 drive_download(iris_ss, path = iris_xlsxfile, overwrite = TRUE)
 #> File downloaded:
-#> • iris-23bd5a6dc56b <id: 1Gb2mtnsZXfhCOYSPT3PfNeHYUERwEU3vkcTcUJR9E6U>
+#> • iris-27be458f0b9e <id: 111bZx-YVAw_lxzvVYg9sYR2_RpIldG8aSPuN3aFyHsY>
 #> Saved locally as:
-#> • /tmp/RtmpsSr7p6/iris-23bd5a6dc56b.xlsx
+#> • /tmp/Rtmp0MsJcK/iris-27be458f0b9e.xlsx
 ```
 
 ## Read xlsx with readxl
@@ -128,5 +128,5 @@ file.remove(iris_tempfile, iris_xlsxfile)
 #> [1] TRUE TRUE
 drive_trash(iris_ss)
 #> File trashed:
-#> • iris-23bd5a6dc56b <id: 1Gb2mtnsZXfhCOYSPT3PfNeHYUERwEU3vkcTcUJR9E6U>
+#> • iris-27be458f0b9e <id: 111bZx-YVAw_lxzvVYg9sYR2_RpIldG8aSPuN3aFyHsY>
 ```

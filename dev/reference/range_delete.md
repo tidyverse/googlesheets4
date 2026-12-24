@@ -121,5 +121,5 @@ gs4_find("range-delete-example") %>%
   googledrive::drive_trash()
 #> File trashed:
 #> • range-delete-example
-#>   <id: 1tbbtKFwmvoiiEj2cxnvuDHuhxJ-R9J8e16xkV-QqGfo>
+#>   <id: 189WtZJTT9F9GidgAMgPUO2ocyPAtc0h-6M1rq-iFa_E>
 ```

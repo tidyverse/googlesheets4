@@ -140,5 +140,5 @@ range_clear(ss, range = "10:10", reformat = FALSE)
 gs4_find("range-flood-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • range-flood-demo <id: 1X9dkHvhkdnzWBXrT35EMx8inw9edTtAakxg-Bsa8FOg>
+#> • range-flood-demo <id: 1qKWkz7_mZPA3WgLS0ElTS9bG33DkXamN5DCIrD1sUME>
 ```

@@ -92,10 +92,10 @@ gs4_create(
 gs4_find("gs4-create-demo") %>%
   googledrive::drive_trash()
 #> Files trashed:
-#> • gs4-create-demo-6 <id: 1QIs1-w5sOnGeAV4kWeDTmffViDzsuJ2z1YczHt_i7Bc>
-#> • gs4-create-demo-5 <id: 1nf5QBn8l_c8SAUUT3rI7ihDXVeVBy83zbMbmxk02C8c>
-#> • gs4-create-demo-4 <id: 1gvvrMWYDpzmgzP6wj1Etr3Ch3pAXgsPh35jGMTpZUcI>
-#> • gs4-create-demo-3 <id: 1K_LOGr9quYI_UVtCLg1NuKzGhr315OiM9RSZUic0n5w>
-#> • gs4-create-demo-2 <id: 1_YWbflk95uPnUreKvkzFGntPbCVxRfeMC7Umc21IWS4>
-#> • gs4-create-demo-1 <id: 1oLyd1J-U9ibkaTbblQV2Vd0Lw4A3zNH530kmOhdMm68>
+#> • gs4-create-demo-6 <id: 1qq4AyzbuKpD_2WAk1EbCGc42LydR-wfCDr5ahu5rm_o>
+#> • gs4-create-demo-5 <id: 1q7OnUb0dIWJ--V1vcB9tGoNmWZe8y_VUD28z5iUN_Po>
+#> • gs4-create-demo-4 <id: 1yh_ygYqWE0wrGMhQ1N67ZLL2wm-fKQejWZKri6fv2n8>
+#> • gs4-create-demo-3 <id: 1CPSH8d_M56HqswiSsZeIWzHuAqBkb_5PsizXkPuc-sM>
+#> • gs4-create-demo-2 <id: 18R_g_J1uZJc3wCl0oOUPo3YE2pcnD3yasaJ8g1d25Mg>
+#> • gs4-create-demo-1 <id: 1DXUwBQHLXlFTfvbB69Ik8iqEzwEfkIxpJ00HHC0xCrA>
 ```

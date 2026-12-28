@@ -75,15 +75,10 @@ Other worksheet functions:
 # create a Sheet with the default initial worksheet
 (ss <- gs4_create("sheet-resize-demo"))
 #> ✔ Creating new Sheet: sheet-resize-demo.
-#> ✖ Request 1 failed [500: DATA_LOSS].
-#> ℹ Will retry in 3.1s.
-#> ⠙ Retry happens in  2s
-#> ⠙ Retry happens in  0s
-#> ✔ Request 2 successful!
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheet-resize-demo                           
-#>               ID: 1QZJ8lrNOmLAudHPgJX7B7msj1tAqyEaRG_fNJ-0eaGA
+#>               ID: 1oJXdJk-Oeepr3GgYz3lZJ4XCf3bFeRUgi3v0wj9qqDw
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -135,5 +130,5 @@ sheet_properties(ss)
 gs4_find("sheet-resize-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • sheet-resize-demo <id: 1QZJ8lrNOmLAudHPgJX7B7msj1tAqyEaRG_fNJ-0eaGA>
+#> • sheet-resize-demo <id: 1oJXdJk-Oeepr3GgYz3lZJ4XCf3bFeRUgi3v0wj9qqDw>
 ```

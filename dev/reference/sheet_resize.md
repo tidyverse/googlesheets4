@@ -78,7 +78,7 @@ Other worksheet functions:
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheet-resize-demo                           
-#>               ID: 1oJXdJk-Oeepr3GgYz3lZJ4XCf3bFeRUgi3v0wj9qqDw
+#>               ID: 1pnlaJ0SxF1X3hrHTDkwq5uOqwSFoVogVBiVsW8FSH8U
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -130,5 +130,5 @@ sheet_properties(ss)
 gs4_find("sheet-resize-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • sheet-resize-demo <id: 1oJXdJk-Oeepr3GgYz3lZJ4XCf3bFeRUgi3v0wj9qqDw>
+#> • sheet-resize-demo <id: 1pnlaJ0SxF1X3hrHTDkwq5uOqwSFoVogVBiVsW8FSH8U>
 ```

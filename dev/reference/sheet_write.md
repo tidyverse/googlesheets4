@@ -131,7 +131,7 @@ read_sheet(ss)
 # clean up
 googledrive::drive_trash(ss)
 #> File trashed:
-#> • heartsick-sealion <id: 1b7YFVd9Szn7c9EEyboq9ReEYSmQ6xIxfkuZb4bCyAjk>
+#> • heartsick-sealion <id: 1qI8wEEeMYAV7qT-i7jWFEYla1_l2HCtHZf_4g3Y4zj8>
 
 # create a Sheet with some initial, placeholder data
 ss <- gs4_create(
@@ -155,9 +155,9 @@ sheet_properties(ss)
 #> # A tibble: 3 × 8
 #>   name  index         id type  visible grid_rows grid_columns data  
 #>   <chr> <int>      <int> <chr> <lgl>       <int>        <int> <list>
-#> 1 alpha     0 1212420403 GRID  TRUE            2            1 <NULL>
-#> 2 omega     1   20866750 GRID  TRUE           33           11 <NULL>
-#> 3 df        2  699215437 GRID  TRUE            4            2 <NULL>
+#> 1 alpha     0 1159586887 GRID  TRUE            2            1 <NULL>
+#> 2 omega     1 1445533023 GRID  TRUE           33           11 <NULL>
+#> 3 df        2  309764985 GRID  TRUE            4            2 <NULL>
 
 # view your magnificent creation in the browser
 gs4_browse(ss)
@@ -166,5 +166,5 @@ gs4_browse(ss)
 gs4_find("sheet-write-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • sheet-write-demo <id: 1Um2jnVJTFY_NTPbELzRlfqieSoBQ5MA8wCzR8zKJPHg>
+#> • sheet-write-demo <id: 1wG84nMtwcnXZc8OEuhKd4_cME-vXX6NY-ZDJ2_v4SLU>
 ```

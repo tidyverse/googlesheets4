@@ -66,7 +66,7 @@ It is powered by the gargle package, which consults several options:
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: gs4-quiet-demo                              
-#>               ID: 1q3P5y7ZwRcni3lcY5rR0TqPJjQtxDPmSwOdi7RcnkHI
+#>               ID: 1NxBhb9K5s3uB0DZ3nmDcWy_An_om2SDKuzza0dUsw-0
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -112,5 +112,5 @@ read_sheet(ss)
 gs4_find("gs4-quiet-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • gs4-quiet-demo <id: 1q3P5y7ZwRcni3lcY5rR0TqPJjQtxDPmSwOdi7RcnkHI>
+#> • gs4-quiet-demo <id: 1NxBhb9K5s3uB0DZ3nmDcWy_An_om2SDKuzza0dUsw-0>
 ```

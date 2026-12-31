@@ -62,7 +62,7 @@ ss1
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-create-demo-1                        
-#>               ID: 1ha-HgcAI3e3pmtUIICiSdoFXyuG71VOTEEbyaNTGRpA
+#>               ID: 1o4afNzyH1HljAvvsQmEJ9lsf1ywK42mJTQCSTkv1s-o
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -93,7 +93,7 @@ ss2
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-create-demo-2                        
-#>               ID: 1io13O--9zHjZbGziGxyJh2iz5u6s4C1HYiXgp-PqWgo
+#>               ID: 18awntDxbl5ma8_QAU-PP_UD13s48Eprbcr-NXgbCZrg
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 2                                           
@@ -127,7 +127,7 @@ ss3
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-create-demo-3                        
-#>               ID: 1Ht3jlYe-JEie6TLUDa9a2gXLd9SmRuzPRutHJDRx7pY
+#>               ID: 12p9k2Byi5bz4DAO7P0qpm-gc-YUXqQdIJqyyBxHfvdc
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -157,7 +157,7 @@ ss4
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-create-demo-4                        
-#>               ID: 1CF6x6w9_CLvMb3tDpF1iODqMMZ5Uqj6m7-zzmWVbFPk
+#>               ID: 16nMrbkHXRkmzZA2rOzTjfzxE4eQCaQ83OrHPQQa8W5U
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 2                                           
@@ -192,7 +192,7 @@ ss5
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-create-demo-5                        
-#>               ID: 1TBAUQXWuZPm9isvOM59q5NYGu6pPPJk8iWiH9LsNQP4
+#>               ID: 1Yp9GfQ0hHjr4dMdkqP7E-RcZ8t1bx3f2SoUMVERD914
 #>           Locale: fr_FR                                       
 #>        Time zone: Europe/Paris                                
 #>      # of sheets: 1                                           
@@ -221,15 +221,15 @@ gs4_find("sheets-create-demo") %>%
   googledrive::drive_trash()
 #> Files trashed:
 #> • sheets-create-demo-5
-#>   <id: 1TBAUQXWuZPm9isvOM59q5NYGu6pPPJk8iWiH9LsNQP4>
+#>   <id: 1Yp9GfQ0hHjr4dMdkqP7E-RcZ8t1bx3f2SoUMVERD914>
 #> • sheets-create-demo-4
-#>   <id: 1CF6x6w9_CLvMb3tDpF1iODqMMZ5Uqj6m7-zzmWVbFPk>
+#>   <id: 16nMrbkHXRkmzZA2rOzTjfzxE4eQCaQ83OrHPQQa8W5U>
 #> • sheets-create-demo-3
-#>   <id: 1Ht3jlYe-JEie6TLUDa9a2gXLd9SmRuzPRutHJDRx7pY>
+#>   <id: 12p9k2Byi5bz4DAO7P0qpm-gc-YUXqQdIJqyyBxHfvdc>
 #> • sheets-create-demo-2
-#>   <id: 1io13O--9zHjZbGziGxyJh2iz5u6s4C1HYiXgp-PqWgo>
+#>   <id: 18awntDxbl5ma8_QAU-PP_UD13s48Eprbcr-NXgbCZrg>
 #> • sheets-create-demo-1
-#>   <id: 1ha-HgcAI3e3pmtUIICiSdoFXyuG71VOTEEbyaNTGRpA>
+#>   <id: 1o4afNzyH1HljAvvsQmEJ9lsf1ywK42mJTQCSTkv1s-o>
 ```
 
 ## `write_sheet()`, a.k.a. `sheet_write()`
@@ -259,7 +259,7 @@ random_ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: unfearing-guineafowl                        
-#>               ID: 1GGyNWG9bl_MwBTvkQzcAIQT6uAjb_3kaPLSI3HQnQtY
+#>               ID: 1Zu1TF7ZWTzOa75bZoKmiyGNdnynX4CO3VA0nBZogSLk
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -288,7 +288,7 @@ but we send no data.
 googledrive::drive_trash(random_ss)
 #> File trashed:
 #> • unfearing-guineafowl
-#>   <id: 1GGyNWG9bl_MwBTvkQzcAIQT6uAjb_3kaPLSI3HQnQtY>
+#>   <id: 1Zu1TF7ZWTzOa75bZoKmiyGNdnynX4CO3VA0nBZogSLk>
 
 ss1 <- gs4_create(
   "write-sheets-demo-1",
@@ -299,7 +299,7 @@ ss1
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: write-sheets-demo-1                         
-#>               ID: 1IZlSrPXpePEK37ekq4GakD2sCLfYr5IP_4OViV4a12w
+#>               ID: 1kECKKHE1PYVVD2PFm2HI_qjYAUqpAtWXF00eVUBddyo
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -322,7 +322,7 @@ ss1
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: write-sheets-demo-1                         
-#>               ID: 1IZlSrPXpePEK37ekq4GakD2sCLfYr5IP_4OViV4a12w
+#>               ID: 1kECKKHE1PYVVD2PFm2HI_qjYAUqpAtWXF00eVUBddyo
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -361,7 +361,7 @@ ss1
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: write-sheets-demo-1                         
-#>               ID: 1IZlSrPXpePEK37ekq4GakD2sCLfYr5IP_4OViV4a12w
+#>               ID: 1kECKKHE1PYVVD2PFm2HI_qjYAUqpAtWXF00eVUBddyo
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 4                                           
@@ -382,7 +382,7 @@ gs4_find("write-sheets-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
 #> • write-sheets-demo-1
-#>   <id: 1IZlSrPXpePEK37ekq4GakD2sCLfYr5IP_4OViV4a12w>
+#>   <id: 1kECKKHE1PYVVD2PFm2HI_qjYAUqpAtWXF00eVUBddyo>
 ```
 
 ## `sheet_append()`
@@ -435,7 +435,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-append-demo                          
-#>               ID: 1PE51DNOcPjGQtM0rxCVCwIH-nQYMsWyoMaNTZgKDob8
+#>               ID: 1-r12oxwXvxNTaFBYgebjd_6hLi6LJbl2cMZT5GSs02k
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -466,7 +466,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-append-demo                          
-#>               ID: 1PE51DNOcPjGQtM0rxCVCwIH-nQYMsWyoMaNTZgKDob8
+#>               ID: 1-r12oxwXvxNTaFBYgebjd_6hLi6LJbl2cMZT5GSs02k
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -483,7 +483,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-append-demo                          
-#>               ID: 1PE51DNOcPjGQtM0rxCVCwIH-nQYMsWyoMaNTZgKDob8
+#>               ID: 1-r12oxwXvxNTaFBYgebjd_6hLi6LJbl2cMZT5GSs02k
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -500,7 +500,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-append-demo                          
-#>               ID: 1PE51DNOcPjGQtM0rxCVCwIH-nQYMsWyoMaNTZgKDob8
+#>               ID: 1-r12oxwXvxNTaFBYgebjd_6hLi6LJbl2cMZT5GSs02k
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -517,7 +517,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-append-demo                          
-#>               ID: 1PE51DNOcPjGQtM0rxCVCwIH-nQYMsWyoMaNTZgKDob8
+#>               ID: 1-r12oxwXvxNTaFBYgebjd_6hLi6LJbl2cMZT5GSs02k
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -550,7 +550,7 @@ gs4_find("sheets-append-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
 #> • sheets-append-demo
-#>   <id: 1PE51DNOcPjGQtM0rxCVCwIH-nQYMsWyoMaNTZgKDob8>
+#>   <id: 1-r12oxwXvxNTaFBYgebjd_6hLi6LJbl2cMZT5GSs02k>
 ```
 
 ## `range_write()`
@@ -767,7 +767,7 @@ show writing data of disparate type to a 1-row or a 1-column region.
 gs4_find("sheets-edit-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • sheets-edit-demo <id: 1wJdLHGFKKo44OoyzB8nNrYSjGUaTvPBRoykS2g1qncI>
+#> • sheets-edit-demo <id: 1WpeoLomHjaxEx3FxuqPQl7GIQN9ms3K__RCmUAMNTF8>
 ```
 
 ## Write formulas
@@ -799,7 +799,7 @@ lang_dat$translated <- gs4_formula(
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-formula-demo                         
-#>               ID: 1HkI_3d0Jfq5BpR322szWK--0_qiYohHwDSsBgsRD6-Y
+#>               ID: 1ToJJ7Jcx_V4oOmJsh7gtYPpy5ntps2bU2wYNTCqDc4Y
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -832,7 +832,7 @@ gs4_find("sheets-formula-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
 #> • sheets-formula-demo
-#>   <id: 1HkI_3d0Jfq5BpR322szWK--0_qiYohHwDSsBgsRD6-Y>
+#>   <id: 1ToJJ7Jcx_V4oOmJsh7gtYPpy5ntps2bU2wYNTCqDc4Y>
 ```
 
 ## `range_flood()`
@@ -854,7 +854,7 @@ df <- gs4_fodder(10)
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: range-flood-demo                            
-#>               ID: 1Q-o9zd6CfICh0FBlt4w376IQlW-A0rCqsGyPHbYvhEc
+#>               ID: 1r-QzA70aKcdXJrTJgrwvk1P9mf_GueJmcs4LXykSPPs
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -957,7 +957,7 @@ range_read(ss)
 gs4_find("range-flood-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • range-flood-demo <id: 1Q-o9zd6CfICh0FBlt4w376IQlW-A0rCqsGyPHbYvhEc>
+#> • range-flood-demo <id: 1r-QzA70aKcdXJrTJgrwvk1P9mf_GueJmcs4LXykSPPs>
 ```
 
 ## `range_delete()`
@@ -982,7 +982,7 @@ df <- gs4_fodder(4)
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: sheets-delete-demo                          
-#>               ID: 1kYbsiWdHCuokFBu-MP65l10npi5WxbNg6zmQkl4f9nA
+#>               ID: 1yQlHW07NKOPXiCTBCR4wYxSOny2u_Zl807_yJPOlNSM
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -1073,5 +1073,5 @@ gs4_find("sheets-delete-demo") %>%
   googledrive::drive_trash()
 #> File trashed:
 #> • sheets-delete-demo
-#>   <id: 1kYbsiWdHCuokFBu-MP65l10npi5WxbNg6zmQkl4f9nA>
+#>   <id: 1yQlHW07NKOPXiCTBCR4wYxSOny2u_Zl807_yJPOlNSM>
 ```

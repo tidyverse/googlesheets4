@@ -114,17 +114,17 @@ sheet_properties(ss)
 #> # A tibble: 7 × 8
 #>   name        index      id type  visible grid_rows grid_columns data  
 #>   <chr>       <int>   <int> <chr> <lgl>       <int>        <int> <list>
-#> 1 eggplant        0  7.99e8 GRID  TRUE            3            6 <NULL>
+#> 1 eggplant        0  1.62e9 GRID  TRUE            3            6 <NULL>
 #> 2 Sheet1          1  0      GRID  TRUE         1000           26 <NULL>
-#> 3 apple           2  1.97e9 GRID  TRUE         1000           26 <NULL>
-#> 4 banana          3  4.70e8 GRID  TRUE         1000           26 <NULL>
-#> 5 Sheet2          4  2.88e8 GRID  TRUE         1000           26 <NULL>
-#> 6 coconut         5  4.67e8 GRID  TRUE         1000           26 <NULL>
-#> 7 dragonfruit     6  1.08e9 GRID  TRUE         1000           26 <NULL>
+#> 3 apple           2  7.09e8 GRID  TRUE         1000           26 <NULL>
+#> 4 banana          3  6.86e8 GRID  TRUE         1000           26 <NULL>
+#> 5 Sheet2          4  1.86e9 GRID  TRUE         1000           26 <NULL>
+#> 6 coconut         5  6.55e8 GRID  TRUE         1000           26 <NULL>
+#> 7 dragonfruit     6  1.59e9 GRID  TRUE         1000           26 <NULL>
 
 # clean up
 gs4_find("add-sheets-to-me") %>%
   googledrive::drive_trash()
 #> File trashed:
-#> • add-sheets-to-me <id: 1cfKFBsSm1VldOURD2cUCReVifNFVAdFW3XfHQJjY43o>
+#> • add-sheets-to-me <id: 16PxguMdED0oY4zWQz9VkeyxL87I91wehazBy545LiOE>
 ```

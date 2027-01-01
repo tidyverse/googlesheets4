@@ -212,11 +212,14 @@ df <- data.frame(x = 1:3, y = letters[1:3])
 
 ss <- sheet_write(df)
 #> ✔ Creating new Sheet: unfearing-guineafowl.
+#> ✖ Request 1 failed [503: UNAVAILABLE].
+#> ℹ Will retry in 1s.
+#> ✔ Request 2 successful!
 ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: unfearing-guineafowl                        
-#>               ID: 12hI9wkjlpy9_8xl-laVeIAtIeV1QKrrhFLQQin6xieE
+#>               ID: 1HIQ88uFiLBfhAEhJuA5nBxoLben0VCIiXoXhr7YZVOM
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -241,7 +244,7 @@ so we can specify the new Sheet’s name.
 googledrive::drive_trash(ss)
 #> File trashed:
 #> • unfearing-guineafowl
-#>   <id: 12hI9wkjlpy9_8xl-laVeIAtIeV1QKrrhFLQQin6xieE>
+#>   <id: 1HIQ88uFiLBfhAEhJuA5nBxoLben0VCIiXoXhr7YZVOM>
 
 ss <- gs4_create("testy-hedgehog", sheets = df)
 #> ✔ Creating new Sheet: testy-hedgehog.
@@ -249,7 +252,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: testy-hedgehog                              
-#>               ID: 1hYatBzE5Dc99Nl8pfrqCS47vkLVv6gvjo1-0qKyRBMY
+#>               ID: 1Z_sBbgOnZsZ2qiuak3Yk5gpJCnWPIH_ELeyNm4ZuWas
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 1                                           
@@ -272,7 +275,7 @@ ss
 #> 
 #> ── <googlesheets4_spreadsheet> ────────────────────────────────────────
 #> Spreadsheet name: testy-hedgehog                              
-#>               ID: 1hYatBzE5Dc99Nl8pfrqCS47vkLVv6gvjo1-0qKyRBMY
+#>               ID: 1Z_sBbgOnZsZ2qiuak3Yk5gpJCnWPIH_ELeyNm4ZuWas
 #>           Locale: en_US                                       
 #>        Time zone: Etc/GMT                                     
 #>      # of sheets: 2                                           
@@ -352,14 +355,14 @@ We take one last look at the sheets we created in `ss`, then clean up.
 
 sheet_properties(ss)
 #> # A tibble: 2 × 8
-#>   name     index         id type  visible grid_rows grid_columns data  
-#>   <chr>    <int>      <int> <chr> <lgl>       <int>        <int> <list>
-#> 1 df           0  433522038 GRID  TRUE            9            2 <NULL>
-#> 2 chickwts     1 1190820762 GRID  TRUE           72            2 <NULL>
+#>   name     index        id type  visible grid_rows grid_columns data  
+#>   <chr>    <int>     <int> <chr> <lgl>       <int>        <int> <list>
+#> 1 df           0 999411289 GRID  TRUE            9            2 <NULL>
+#> 2 chickwts     1 259588052 GRID  TRUE           72            2 <NULL>
 
 googledrive::drive_trash(ss)
 #> File trashed:
-#> • testy-hedgehog <id: 1hYatBzE5Dc99Nl8pfrqCS47vkLVv6gvjo1-0qKyRBMY>
+#> • testy-hedgehog <id: 1Z_sBbgOnZsZ2qiuak3Yk5gpJCnWPIH_ELeyNm4ZuWas>
 ```
 
 The article [Write
